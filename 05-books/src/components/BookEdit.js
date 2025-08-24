@@ -8,7 +8,7 @@ function BookEdit({ book, onSubmit }) {
   };
 
   const handleSubmit = (event) => {
-    event.preventDefault;
+    event.preventDefault();
 
     onSubmit(book.id, title);
   };
