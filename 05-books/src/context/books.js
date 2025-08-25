@@ -49,6 +49,7 @@ function Provider({ children }) {
     deleteBookById,
     editBookById,
     createBook,
+    fetchBooks,
   };
 
   return (
