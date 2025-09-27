@@ -1,5 +1,22 @@
 {
-  "users": [{ "id": 1, "name": "Myra" }],
+  "users": [
+    {
+      "id": 1,
+      "name": "Myra"
+    },
+    {
+      "name": "Edna Spinka",
+      "id": 2
+    },
+    {
+      "name": "Forrest Baumbach",
+      "id": 3
+    },
+    {
+      "name": "Alyssa Wilkinson",
+      "id": 4
+    }
+  ],
   "albums": [],
   "photos": []
 }
