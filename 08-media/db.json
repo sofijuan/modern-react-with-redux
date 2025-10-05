@@ -28,18 +28,8 @@
   "photos": [
     {
       "albumId": 10,
-      "url": "https://loremflickr.com/1096/236?lock=1909296389058050",
-      "id": 1
-    },
-    {
-      "albumId": 10,
       "url": "https://picsum.photos/seed/wS9haP/658/2354",
       "id": 2
-    },
-    {
-      "albumId": 10,
-      "url": "https://loremflickr.com/1197/1505?lock=7475250668647934",
-      "id": 3
     }
   ]
 }
