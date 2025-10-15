@@ -13,7 +13,13 @@ const router = createBrowserRouter([
         index: true,
         element: <HomePage />,
       },
-      { path: "/search", element: <SearchPage /> },
+      {
+        path: "/search",
+        element: <SearchPage />,
+        loader: () => {
+          return ["react", "react-redux", "redux"];
+        },
+      },
       {
         path: "/packages/:name",
         element: <DetailsPage />,
